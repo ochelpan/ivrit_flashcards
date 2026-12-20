@@ -2,7 +2,7 @@
 
 Flashcards for practising Hebrew: cards, matching, spelling and multiple-choice tests, Hebrew → English, English → Hebrew or both ways.
 
-**Open the app:** `https://<github-username>.github.io/<repository-name>/`
+**Open the app:** `[ https://ochelpan.github.io/ivrit_flashcards/](https://ochelpan.github.io/ivrit_flashcards/)`
 
 ## Adding or changing study sets
 
